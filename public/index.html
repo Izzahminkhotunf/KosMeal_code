@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KosMeal — Makan terencana, anggaran terjaga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="authView" class="auth-layout">
+    <section class="hero">
+      <div class="brand"><span class="brand-mark">K</span> KosMeal.</div>
+      <div><small>TEMAN MAKAN ANAK KOS</small><h1>Makan terencana.<br>Anggaran terjaga.</h1>
+      <p>Atur pilihan menu dan jadwal makan, serta pantau pengeluaranmu dalam satu tempat.</p></div>
+      <div class="preview"><b>Rencana meal minggu ini</b><span class="pill">Praktis</span><p>🥣 Senin pagi <strong>Rp10.000</strong></p><p>🍛 Senin siang <strong>Rp15.000</strong></p></div>
+      <small>Solusi sederhana untuk hidup hemat.</small>
+    </section>
+    <section class="auth-panel">
+      <form id="authForm" class="auth-form">
+        <small id="authEyebrow">MULAI DARI SINI</small><h2 id="authTitle">Buat akun KosMeal</h2>
+        <p id="authSubtitle">Kelola menu, jadwal, dan anggaran mingguanmu.</p>
+        <label id="nameWrap">Nama lengkap<input id="name" placeholder="Nama lengkap" autocomplete="name"></label>
+        <label>Email<input id="email" type="email" placeholder="nama@email.com" required autocomplete="email"></label>
+        <label>Password<input id="password" type="password" placeholder="Minimal 6 karakter" required autocomplete="current-password"></label>
+        <button class="primary full" id="authSubmit">Buat akun</button>
+        <p class="switch" id="authSwitch">Sudah punya akun? <a href="#" id="switchAuth">Masuk di sini</a></p>
+        <p id="authMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">K</span> KosMeal.</div>
+      <small class="side-label">MENU UTAMA</small>
+      <nav>
+        <button data-page="dashboard" class="nav active">⌂ <span>Beranda</span></button>
+        <button data-page="menus" class="nav">▤ <span>Menu Makanan</span></button>
+        <button data-page="schedules" class="nav">▦ <span>Jadwal Makan</span></button>
+        <button data-page="budget" class="nav">♙ <span>Anggaran</span></button>
+      </nav>
+      <div class="tip"><b>TIPS HARI INI</b><p>Rencanakan menu dari awal minggu agar pengeluaran lebih terkontrol.</p></div>
+      <button id="logout" class="logout">Keluar</button>
+    </aside>
+    <section class="workspace">
+      <header class="topbar"><span>Rencana makan mingguan</span><span id="userName" class="user-chip">Pengguna</span></header>
+      <div id="pageContent" class="content"></div>
+    </section>
+  </div>
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body></html>
